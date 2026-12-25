@@ -5,12 +5,12 @@
 <p align="center">赵家璧总主编 · 上海良友图书印刷公司</p>
 
 <p align="center">
-  <a href="https://github.com/moo2026/mooessay/releases/download/V10/MooEssay-Sanwen-1-V10.epub"><img src="sanwen-1.svg" width="29%" alt="下载《散文一集》EPUB，第六集，周作人编选" /></a>　<a href="https://github.com/moo2026/mooessay/releases/download/V10/MooEssay-Sanwen-2-V10.epub"><img src="sanwen-2.svg" width="29%" alt="下载《散文二集》EPUB，第七集，郁达夫编选" /></a>　<a href="https://github.com/moo2026/mooessay/releases/download/V10/MooEssay-Sanwen-3-V10.epub"><img src="sanwen-3.svg" width="29%" alt="下载《拾叶·卷三 现代散文选》EPUB，自编原文选本" /></a>
+  <a href="https://github.com/moo2026/mooessay/releases/download/V10.1/MooEssay-Sanwen-1-V10.1.epub"><img src="sanwen-1.png" width="29%" alt="下载《散文一集》EPUB，第六集，周作人编选" /></a>　<a href="https://github.com/moo2026/mooessay/releases/download/V10.1/MooEssay-Sanwen-2-V10.1.epub"><img src="sanwen-2.png" width="29%" alt="下载《散文二集》EPUB，第七集，郁达夫编选" /></a>　<a href="https://github.com/moo2026/mooessay/releases/download/V10.1/MooEssay-Sanwen-3-V10.1.epub"><img src="sanwen-3.png" width="29%" alt="下载《拾叶·卷三 现代散文选》EPUB，自编原文选本" /></a>
 </p>
 
 <p align="center">
-  <strong>点击封面下载</strong> · 简体横排 EPUB V10<br />
-  <a href="https://github.com/moo2026/mooessay/releases/download/V10/MooEssay-Sanwen-1-V10.epub">散文一集</a> · <a href="https://github.com/moo2026/mooessay/releases/download/V10/MooEssay-Sanwen-2-V10.epub">散文二集</a> · <a href="https://github.com/moo2026/mooessay/releases/download/V10/MooEssay-Sanwen-3-V10.epub">拾叶卷三</a><br />
+  <strong>点击封面下载</strong> · 简体横排 EPUB V10.1<br />
+  <a href="https://github.com/moo2026/mooessay/releases/download/V10.1/MooEssay-Sanwen-1-V10.1.epub">散文一集</a> · <a href="https://github.com/moo2026/mooessay/releases/download/V10.1/MooEssay-Sanwen-2-V10.1.epub">散文二集</a> · <a href="https://github.com/moo2026/mooessay/releases/download/V10.1/MooEssay-Sanwen-3-V10.1.epub">拾叶卷三</a><br />
   <a href="catalog.csv">原两集篇目</a> · <a href="volume-3.csv">卷三篇目</a> · <a href="COLLATION.md">校勘记</a>
 </p>
 
@@ -54,13 +54,15 @@
 
 两册据四份影印对读。先按竖栏和字格识读，再与同篇录文比对，遇到差异回看原栏。简体转换、横排引号和跨页分段涉及编辑判断，算法和模型分工见各册 AI 前言。
 
+V10.1 修复了三册在 Mac「图书」书架上只显示纯色封面的问题。书架封面取自原图，书内仍用矢量图。篇目、正文和注释与 V10 相同。
+
 V10 复查重字、漏字和断句，按原栏记录 [115 处修订](changes-V10.csv)。朱自清《桨声灯影里的秦淮河》篇首，两份影印同作“一九二三年八月的一晚”。一集徐志摩《天目山中笔记》结尾补回“领教”。
 
 V09 重点复读了 [36 个篇章](review.csv)，记录 786 处修改，含标点、增删和字形。前版选段仍有 179 个汉字未能自动定位到原栏。全书尚未逐字人工校定，旧译名、夹注、引号与跨页断句尤需复读。如有勘误，欢迎在 [Issues](https://github.com/moo2026/mooessay/issues) 留下卷次、篇名、印刷页码和建议改法。
 
-三册均通过 EPUBCheck。离线 EPUB.js 在 390 × 844 视口抽查了 68 个入口。未在 iPhone 或 Actually Read 真机验证。
+三册均通过 EPUBCheck。在 Mac「图书」中逐册检查了新版书架封面。V10 曾用离线 EPUB.js 在 390 × 844 视口抽查了 68 个入口。未在 iPhone 或 Actually Read 真机验证。
 
-[版本说明](https://github.com/moo2026/mooessay/releases/tag/V10)　·　[电子书校验值](SHA256SUMS)
+[版本说明](https://github.com/moo2026/mooessay/releases/tag/V10.1)　·　[电子书校验值](SHA256SUMS)
 
 <details>
 <summary><strong>本地复核</strong>　校验电子书、比对录文与影印</summary>
@@ -69,8 +71,8 @@ V09 重点复读了 [36 个篇章](review.csv)，记录 786 处修改，含标�
 
 ```sh
 python3 -m unittest -v
-python3 verify.py --sha256 MooEssay-Sanwen-1-V10.epub MooEssay-Sanwen-2-V10.epub
-python3 check3.py MooEssay-Sanwen-3-V10.epub
+python3 verify.py --sha256 MooEssay-Sanwen-1-V10.1.epub MooEssay-Sanwen-2-V10.1.epub
+python3 check3.py MooEssay-Sanwen-3-V10.1.epub
 ```
 
 比对两份同篇 UTF-8 文本时，先自行统一繁简。脚本按基本汉字匹配连续片段，列出匹配段之间的短异文及段内引号差别。偏移从 0 开始。首尾、长段缺失、罕见字与外文须另查。输出只供复读，原文件不变。
