@@ -2,15 +2,15 @@
   <img src="masthead.svg" width="100%" alt="MooEssay · 拾叶｜《中国新文学大系（1917—1927）》散文两集" />
 </p>
 
-<p align="center">赵家璧 总主编　·　上海良友图书印刷公司 印行</p>
+<p align="center">赵家璧总主编 · 上海良友图书印刷公司</p>
 
 <p align="center">
   <a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-1-V09.epub"><img src="sanwen-1.svg" width="36%" alt="下载《散文一集》EPUB，第六集，周作人编选" /></a>　　<a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-2-V09.epub"><img src="sanwen-2.svg" width="36%" alt="下载《散文二集》EPUB，第七集，郁达夫编选" /></a>
 </p>
 
 <p align="center">
-  <strong>点击封面下载 EPUB</strong>　·　简体横排校读版 V09<br />
-  <a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-1-V09.epub">散文一集</a>　｜　<a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-2-V09.epub">散文二集</a>　｜　<a href="catalog.csv">两集篇目</a>　｜　<a href="COLLATION.md">校勘记</a>
+  <strong>点击封面下载</strong> · 简体横排 EPUB V09<br />
+  <a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-1-V09.epub">散文一集</a> · <a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-2-V09.epub">散文二集</a> · <a href="catalog.csv">篇目</a> · <a href="COLLATION.md">校勘记</a>
 </p>
 
 ## 同读一夜秦淮
@@ -19,7 +19,7 @@
 
 ## 版本与篇目
 
-MooEssay · 拾叶 收录《中国新文学大系（1917—1927）》第一辑的散文两集。第六集由周作人编选，第七集由郁达夫编选。封面依原书风貌重绘，页首的《播种者》取自二集书名页的重绘插图。
+本项目收录《中国新文学大系（1917—1927）》第一辑的散文两集。原书由赵家璧总主编，上海良友图书印刷公司印行。封面依原书风貌重绘，页首的《播种者》取自二集书名页的重绘插图。
 
 | 卷次 | 编选 | 目录项（含导言） | 原页锚点 |
 | --- | --- | ---: | ---: |
