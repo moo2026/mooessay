@@ -1,33 +1,58 @@
-# MooEssay · 拾叶｜《中国新文学大系（1917—1927）》散文两集
+<p align="center">
+  <img src="masthead.svg" width="100%" alt="MooEssay · 拾叶｜《中国新文学大系（1917—1927）》散文两集" />
+</p>
 
-赵家璧总主编，上海良友图书印刷公司印行。这里收录第一辑第六集和第七集的简体横排校读本，以及查阅原页、对读异文和检查电子书的工具。
+<p align="center">赵家璧 总主编　·　上海良友图书印刷公司 印行</p>
 
-| V09 校读版 | 编选 | 目录项（含导言） | 原页锚点 |
+<p align="center">
+  <a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-1-V09.epub"><img src="sanwen-1.svg" width="36%" alt="下载《散文一集》EPUB，第六集，周作人编选" /></a>　　<a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-2-V09.epub"><img src="sanwen-2.svg" width="36%" alt="下载《散文二集》EPUB，第七集，郁达夫编选" /></a>
+</p>
+
+<p align="center">
+  <strong>点击封面下载 EPUB</strong>　·　简体横排校读版 V09<br />
+  <a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-1-V09.epub">散文一集</a>　｜　<a href="https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-2-V09.epub">散文二集</a>　｜　<a href="catalog.csv">两集篇目</a>　｜　<a href="COLLATION.md">校勘记</a>
+</p>
+
+## 同读一夜秦淮
+
+翻到《散文一集》第 229 页，再翻到《散文二集》第 367 页，会遇见两篇同题的《桨声灯影里的秦淮河》。一篇出自俞平伯，一篇出自朱自清。同一条河，同一次夜游，分在两册，正好对读。
+
+## 版本与篇目
+
+MooEssay · 拾叶 收录《中国新文学大系（1917—1927）》第一辑的散文两集。第六集由周作人编选，第七集由郁达夫编选。封面依原书风貌重绘，页首的《播种者》取自二集书名页的重绘插图。
+
+| 卷次 | 编选 | 目录项（含导言） | 原页锚点 |
 | --- | --- | ---: | ---: |
-| [下载《散文一集》EPUB](https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-1-V09.epub) | 周作人 | 72 | 464 |
-| [下载《散文二集》EPUB](https://github.com/moo2026/mooessay/releases/download/V09/MooEssay-Sanwen-2-V09.epub) | 郁达夫 | 134 | 461 |
+| 第六集《散文一集》 | 周作人 | 72 | 464 |
+| 第七集《散文二集》 | 郁达夫 | 134 | 461 |
 
-[版本说明](https://github.com/moo2026/mooessay/releases/tag/V09) · [篇目与页码](catalog.csv) · [影印来源](sources.json) · [校勘记](COLLATION.md) · [文件校验值](SHA256SUMS)
+两册可随屏幕宽度重排，正文不显示原书页码。查原文时，可用阅读器的页码列表跳转，或按[篇目表](catalog.csv)找到主本 PDF 对应页。部分组文分节建目，目录项数与独立作品数不同。
 
-两册可重排，封面用 SVG 重绘。阅读时页码隐藏，查原文可从阅读器的页码列表跳转，或按篇目表找主本 PDF。部分组文分节建目，目录项数与独立作品数不同。
-
-## 从一篇文章找到原页
-
-在[篇目表](catalog.csv)中搜索《补破衣的老妇人》。二集正文第 400 页是主本 PDF 第 431 张。备本同一位置是第 427 张，却错收了《二马》的一页。此处须看主本。两份 PDF 总数相差四张，各张的去向见[逐页对照表](pages.csv)。
+<details>
+<summary><strong>底本与页码</strong>　如何从篇名找到影印原页</summary>
 
 一集主本未见独立版权页，印次未定。二集主本卷首载 1935 年 8 月 30 日初版。备本用来辨字和核对页序，未用来拼接整页。本项目不收续编，也未从其他选本移入篇目。
 
-## 校读进度
+在篇目表中搜索《补破衣的老妇人》。二集正文第 400 页是主本 PDF 第 431 张。备本同一位置是第 427 张，却错收了《二马》的一页。此处须看主本。两份 PDF 总数相差四张，各张的去向见[逐页对照表](pages.csv)。
+
+[四份影印来源与校验值](sources.json)　·　[主备本校勘记](COLLATION.md)
+
+</details>
+
+## 校读小记
 
 两册据四份影印对读。先按竖栏和字格识读，再与同篇录文比对，遇到差异回看原栏。简体转换、横排引号和跨页分段涉及编辑判断，算法和模型分工见各册 AI 前言。
 
-V09 在前版基础上重点复读 [36 个篇章](review.csv)，记录 786 处修改，含标点、增删和字形。前版选段仍有 179 个汉字未能自动定位到原栏。全书尚未逐字人工校定，旧译名、夹注、引号与跨页断句尤需复读。发现问题可在 [Issues](https://github.com/moo2026/mooessay/issues) 留下卷次、篇名、印刷页码和建议改法。
+V09 重点复读了 [36 个篇章](review.csv)，记录 786 处修改，含标点、增删和字形。前版选段仍有 179 个汉字未能自动定位到原栏。全书尚未逐字人工校定，旧译名、夹注、引号与跨页断句尤需复读。如有勘误，欢迎在 [Issues](https://github.com/moo2026/mooessay/issues) 留下卷次、篇名、印刷页码和建议改法。
 
 两册均通过 EPUBCheck。离线 EPUB.js 在 390 × 844 视口抽查了 50 个入口。未在 iPhone 或 Actually Read 真机验证。
 
-## 本地复核
+[版本说明](https://github.com/moo2026/mooessay/releases/tag/V09)　·　[电子书校验值](SHA256SUMS)
 
-使用 Python 3.11 或更高版本。在仓库根目录执行。前两项只用标准库，把两册下载到当前目录即可核对文件、篇序、题头、署名、隐藏页标、内链、脚注回跳和角引号配对。
+<details>
+<summary><strong>本地复核</strong>　校验电子书、比对录文与影印</summary>
+
+使用 Python 3.11 或更高版本。在仓库根目录执行。以下两条命令只用标准库，把两册下载到当前目录即可核对文件、篇序、题头、署名、隐藏页标、内链、脚注回跳和角引号配对。
 
 ```sh
 python3 -m unittest -v
@@ -50,6 +75,8 @@ python3 columns.py sources 7 32 --model PP-OCRv6_rec_small.onnx
 ```
 
 最后两条按主本 PDF 张号定位竖栏，输出从右到左的栏框和字格序号。坐标以校斜后宽 1500 像素的图像为准。指定本地模型时另输出两种 OCR 草稿。模型可从 RapidOCR 3.10.1 的 models 目录取得。仓库未附原扫描、模型或中间录文，只提供校勘与复核工具，不能从四份扫描自动重建全部人工取舍。
+
+</details>
 
 ## 权利说明
 
