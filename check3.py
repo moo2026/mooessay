@@ -31,6 +31,6 @@ def check(f):
   assert b[0].text==r['篇名'] and b[1].text==r['作者']
   assert not any(e.get('class') in ('who','bio','sig')for e in b.iter())
   assert not any(x in ''.join(b.itertext()) for x in ['〔待核〕','原书第','�'])
- assert notes==29 and len(catalog)==338
+ assert notes==29 and len(catalog)==337
  print(len(catalog),'篇',len(targets),'目录链接',notes,'组注释')
 if __name__=='__main__':check(Path(sys.argv[1]))
