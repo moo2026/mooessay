@@ -1,0 +1,34 @@
+[
+  {
+    "file": "6.pdf",
+    "use": "主底本",
+    "commons": "https://commons.wikimedia.org/wiki/File:NLC511-023031404015111-27656_散文一集.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/NLC511-023031404015111-27656_%E6%95%A3%E6%96%87%E4%B8%80%E9%9B%86.pdf",
+    "pages": 471,
+    "sha256": "95382c70c865d2bee9d4b4df35fc4ce6ccd1d00d207b90e234d709637646716b"
+  },
+  {
+    "file": "7.pdf",
+    "use": "主底本",
+    "commons": "https://commons.wikimedia.org/wiki/File:SSID-10798634_中國新文學大系_第七集（散文二集）.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/SSID-10798634_%E4%B8%AD%E5%9C%8B%E6%96%B0%E6%96%87%E5%AD%B8%E5%A4%A7%E7%B3%BB_%E7%AC%AC%E4%B8%83%E9%9B%86%EF%BC%88%E6%95%A3%E6%96%87%E4%BA%8C%E9%9B%86%EF%BC%89.pdf",
+    "pages": 473,
+    "sha256": "355bbeabed089e7458d7211b128bc142255d325dd113bb0656c75a5893ac971c"
+  },
+  {
+    "file": "6-ref.pdf",
+    "use": "参校",
+    "commons": "https://commons.wikimedia.org/wiki/File:SSID-13235001_中國新文學大系_散文一集.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/SSID-13235001_%E4%B8%AD%E5%9C%8B%E6%96%B0%E6%96%87%E5%AD%B8%E5%A4%A7%E7%B3%BB_%E6%95%A3%E6%96%87%E4%B8%80%E9%9B%86.pdf",
+    "pages": 471,
+    "sha256": "9b69fe68e9a7cc02e30a3c1aaa3287d8f74993a32468bd408fe19ec369ce1280"
+  },
+  {
+    "file": "7-ref.pdf",
+    "use": "参校",
+    "commons": "https://commons.wikimedia.org/wiki/File:SSID-13235002_中國新文學大系_散文二集.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SSID-13235002_%E4%B8%AD%E5%9C%8B%E6%96%B0%E6%96%87%E5%AD%B8%E5%A4%A7%E7%B3%BB_%E6%95%A3%E6%96%87%E4%BA%8C%E9%9B%86.pdf",
+    "pages": 469,
+    "sha256": "89122079761db59e89228634be6afdc23d640f5da3fd7521e0c444c1a03a119c"
+  }
+]

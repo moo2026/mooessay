@@ -1,0 +1,6 @@
+# Optional, only for pairscan.py and columns.py
+PyMuPDF>=1.24.3
+numpy>=1.26
+opencv-python-headless>=4.8
+# Optional, only for columns.py --model
+onnxruntime>=1.18

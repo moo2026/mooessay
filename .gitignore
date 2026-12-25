@@ -1,0 +1,17 @@
+# Only reviewed files belong here.
+*
+!.gitignore
+!LICENSE
+!README.md
+!COLLATION.md
+!sources.json
+!catalog.csv
+!pages.csv
+!review.csv
+!requirements.txt
+!pairscan.py
+!columns.py
+!collate.py
+!verify.py
+!test_project.py
+!SHA256SUMS
